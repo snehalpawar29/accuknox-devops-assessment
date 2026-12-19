@@ -1,0 +1,8 @@
+
+# TLS certificates and private keys
+wisecow/tls/
+*.key
+*.pem
+
+# Kubernetes backup files
+backup-before-kind-recreate/
