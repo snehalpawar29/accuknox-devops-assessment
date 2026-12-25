@@ -47,6 +47,8 @@ The application is exposed through a Kubernetes Service and NGINX Ingress. HTTPS
                   |
                   v
            Wisecow Application
+```text
+
 Technologies Used
 - AWS EC2
 - Ubuntu Linux
