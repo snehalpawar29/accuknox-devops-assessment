@@ -6,3 +6,4 @@ wisecow/tls/
 
 # Kubernetes backup files
 backup-before-kind-recreate/
+system_health.log
